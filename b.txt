@@ -1,4 +1,0 @@
-hi
-modify b.txt
-modify b.txt
-modify b.txt
